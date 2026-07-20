@@ -1,0 +1,41 @@
+/* Step 3 */
+body{background-color: coral; border: 5px solid black;
+    padding: 5px;}
+
+/* Step 5 */    
+.head{color: darkblue;}
+
+/* Step 6 */
+#bglime{background-color:lime}
+
+/* Step 7 */
+h2 span{color: red;}
+
+/* Step 8 */
+p{color: white;}
+
+/* Step 9 */
+#para{color: green;}
+
+/* Step 10 */
+#para span{color:black; font-size: 20px;}
+
+/* Step 11 */
+/* style for un-ordered list */
+ul{color:white}
+
+ul li:nth-child(1) mark{
+    color:green; background-color: yellow;
+}
+ul li:nth-child(2) mark{
+    color:rgb(48, 31, 171); background-color:rgb(148, 40, 148);
+}
+
+/* style for ordered list  */
+ol{color:white}
+ol li:nth-child(2){
+    color: blue;
+}
+ol li:nth-child(3){
+    color: red;
+}
